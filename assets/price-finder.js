@@ -44,7 +44,9 @@
     p.className = "pf-price";
     p.textContent = it.name + ": " + it.price;
     var note = document.createElement("p");
-    note.textContent = "Starting-at price before sales tax. We confirm your exact price in writing before any work starts.";
+    note.textContent = /\$/.test(it.price)
+      ? "Starting-at price before sales tax. We confirm your exact price in writing before any work starts."
+      : "Text us your model and the problem for a quote. We confirm your exact price in writing before any work starts.";
     var a = document.createElement("a");
     a.className = "btn btn-call";
     a.href = contact + q + "#quote-form";
