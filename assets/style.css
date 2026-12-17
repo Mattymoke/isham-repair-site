@@ -320,3 +320,11 @@ h2 { font-size: 1.3rem; }
 /* Starting prices next to the home page Book button */
 .hero-prices { font-size: 1.1rem; font-weight: 600; color: var(--brand); margin: 0.25rem 0 0.75rem; }
 .hero-prices span { white-space: nowrap; }
+
+.brand-links { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0.75rem 0 1rem; }
+.brand-links a { padding:0.35rem 0.9rem; border:1px solid var(--brand); border-radius:999px; text-decoration:none; font-weight:600; }
+.brand-links a:hover, .brand-links a:focus { background:var(--brand); color:#fff; }
+section.console-brand { scroll-margin-top:1rem; }
+.console-brand .models { margin:0 0 0.5rem; color:var(--muted); }
+.console-brand .note { margin:0 0 0.5rem; font-weight:600; }
+.fine-print { font-size:0.9rem; color:var(--muted); }
