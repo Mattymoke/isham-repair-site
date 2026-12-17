@@ -231,7 +231,26 @@ h2 { font-size: 1.3rem; }
 .handoff .fee { font-weight: 700; color: var(--brand); margin: 0; }
 .handoff h2, .handoff h3 { margin: 0.5rem 0 0.2rem; font-size: 1.1rem; }
 
-.steps li { margin-bottom: 0.6rem; }
+/* Numbered steps: big numbered circles; 2x2 grid on wider screens. */
+.steps { list-style: none; padding: 0; margin: 1rem 0; counter-reset: step; display: grid; gap: 0.75rem; }
+.steps li {
+  counter-increment: step;
+  position: relative;
+  padding: 0.75rem 1rem 0.75rem 3.6rem;
+  background: var(--bg-alt);
+  border-radius: 8px;
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute; left: 0.9rem; top: 0.75rem;
+  width: 2rem; height: 2rem; border-radius: 50%;
+  background: var(--brand); color: #fff;
+  font-weight: 700; line-height: 2rem; text-align: center;
+}
+.steps-short li strong { display: block; }
+@media (min-width: 640px) {
+  .steps-short { grid-template-columns: 1fr 1fr; }
+}
 
 .reviews .review {
   margin: 0 0 1rem;
