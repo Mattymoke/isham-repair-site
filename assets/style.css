@@ -308,10 +308,15 @@ h2 { font-size: 1.3rem; }
     border-top: 1px solid var(--line);
     justify-content: center;
   }
-  .contact-buttons .btn { flex: 1; text-align: center; white-space: nowrap; padding-inline: 0.5rem; }
-  .contact-buttons .btn-call { flex: 2; }
+  .contact-buttons .btn { flex: 1; text-align: center; white-space: nowrap; padding-inline: 0.5rem; font-size: 0.9rem; }
+  .contact-buttons .btn-call { flex: 2; font-size: 0.85rem; }
   body { padding-bottom: 4rem; }
 }
+
+.btn-sell { background:#1d6b35; color:#fff; border-color:#1d6b35; }
+.btn-sell:hover, .btn-sell:focus { background:#155228; border-color:#155228; color:#fff; }
+.sell-cta { border:2px solid #1d6b35; border-radius:10px; padding:1rem 1.25rem; margin:1.5rem 0; background:#f1f8f3; }
+.sell-cta h2 { margin-top:0; }
 
 /* Optional owner photo (About page; renders only when owner_photo.file is set) */
 .owner-photo { max-width: 320px; margin: 0 0 1rem; }
